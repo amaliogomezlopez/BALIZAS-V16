@@ -1,0 +1,27 @@
+# Entornos virtuales (¡LO MÁS IMPORTANTE!)
+venv/
+env/
+.env
+.venv/
+
+# Bases de datos (No se suben, se crean en local)
+*.db
+*.sqlite3
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+
+# Archivos de logs y debug
+*.log
+npm-debug.log*
+
+# Archivos de entorno y claves (¡SEGURIDAD!)
+.env
+.env.captured
+decoded_sample.json
+verify_me.txt
+
+# Playwright media
+test-results/
+playwright-report/

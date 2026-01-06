@@ -1,0 +1,42 @@
+# V16 Beacon Privacy Auditor - Dependencies
+# Python 3.10+ required
+
+# Async HTTP client
+aiohttp>=3.9.0
+
+# Database ORM with async support
+sqlalchemy[asyncio]>=2.0.0
+aiosqlite>=0.19.0
+
+# Data validation
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# Geocoding
+geopy>=2.4.0
+
+# Beautiful console output
+rich>=13.7.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Rate limiting for API calls
+aiolimiter>=1.1.0
+
+# =============================================================================
+# Dynamic Blackspot Collector (Additional)
+# =============================================================================
+
+# Data analysis
+pandas>=2.1.0
+
+# Interactive maps
+folium>=0.15.0
+
+# =============================================================================
+# API Sniffer (Network Reconnaissance)
+# =============================================================================
+
+# Browser automation for network interception
+playwright>=1.40.0

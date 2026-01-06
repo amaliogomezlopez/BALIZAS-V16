@@ -1,0 +1,171 @@
+{
+  "target_url": "https://mapabalizasv16.es/",
+  "scan_time": "2026-01-06T14:45:30.327125",
+  "total_responses": 9,
+  "priority_responses": 9,
+  "all_responses": [
+    {
+      "url": "https://mapabalizasv16.es/",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "is_json": false,
+      "body_size": 16529,
+      "record_count": 0,
+      "score": 8,
+      "headers": {
+        "accept-language": "es-ES",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "sample": null,
+      "body_preview": "<!DOCTYPE html>\r\n<html lang=\"es\">\r\n\r\n<head>\r\n  <meta charset=\"utf-8\">\r\n  <title>Mapa en tiempo real de balizas V16 activas en carreteras de España</title>\r\n  <link rel=\"stylesheet\" href=\"style.css?v=2\">\r\n  <link rel=\"stylesheet\" href=\"https://unpkg.com/leaflet/dist/leaflet.css\" />\r\n  <link rel=\"icon",
+      "timestamp": "2026-01-06T14:45:01.041692"
+    },
+    {
+      "url": "https://mapabalizasv16.es/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/javascript",
+      "is_json": false,
+      "body_size": 1239,
+      "record_count": 0,
+      "score": 4,
+      "headers": {
+        "referer": "https://mapabalizasv16.es/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "accept-language": "es-ES"
+      },
+      "sample": null,
+      "body_preview": "!function(){\"use strict\";function e(e){try{if(\"undefined\"==typeof console)return;\"error\"in console?console.error(e):console.log(e)}catch(e){}}function t(e){return d.innerHTML='<a href=\"'+e.replace(/\"/g,\"&quot;\")+'\"></a>',d.childNodes[0].getAttribute(\"href\")||\"\"}function r(e,t){var r=e.substr(t,2);re",
+      "timestamp": "2026-01-06T14:45:01.055206"
+    },
+    {
+      "url": "https://mapabalizasv16.es/style.css?v=2",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/css; charset=utf-8",
+      "is_json": false,
+      "body_size": 13142,
+      "record_count": 0,
+      "score": 8,
+      "headers": {
+        "referer": "https://mapabalizasv16.es/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "accept-language": "es-ES"
+      },
+      "sample": null,
+      "body_preview": "/* =========================\r\n   RESET\r\n   ========================= */\r\nbody {\r\n  margin: 0;\r\n  padding: 0;\r\n}\r\n\r\n/* =========================\r\n   MAPA\r\n   ========================= */\r\n#map {\r\n  height: 100dvh;\r\n  width: 100vw;\r\n}\r\n\r\n@supports not (height: 100dvh) {\r\n  #map {\r\n    height: 100vh;\r\n",
+      "timestamp": "2026-01-06T14:45:01.061717"
+    },
+    {
+      "url": "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/css",
+      "is_json": false,
+      "body_size": 14806,
+      "record_count": 0,
+      "score": 6,
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "accept-language": "es-ES",
+        "referer": "https://mapabalizasv16.es/"
+      },
+      "sample": null,
+      "body_preview": "/* required styles */\r\n\r\n.leaflet-pane,\r\n.leaflet-tile,\r\n.leaflet-marker-icon,\r\n.leaflet-marker-shadow,\r\n.leaflet-tile-container,\r\n.leaflet-pane > svg,\r\n.leaflet-pane > canvas,\r\n.leaflet-zoom-box,\r\n.leaflet-image-layer,\r\n.leaflet-layer {\r\n\tposition: absolute;\r\n\tleft: 0;\r\n\ttop: 0;\r\n\t}\r\n.leaflet-conta",
+      "timestamp": "2026-01-06T14:45:01.146476"
+    },
+    {
+      "url": "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/javascript; charset=utf-8",
+      "is_json": false,
+      "body_size": 147552,
+      "record_count": 0,
+      "score": 16,
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "accept-language": "es-ES",
+        "referer": "https://mapabalizasv16.es/"
+      },
+      "sample": null,
+      "body_preview": "/* @preserve\n * Leaflet 1.9.4, a JS library for interactive maps. https://leafletjs.com\n * (c) 2010-2023 Vladimir Agafonkin, (c) 2010-2011 CloudMade\n */\n!function(t,e){\"object\"==typeof exports&&\"undefined\"!=typeof module?e(exports):\"function\"==typeof define&&define.amd?define([\"exports\"],e):e((t=\"un",
+      "timestamp": "2026-01-06T14:45:01.162986"
+    },
+    {
+      "url": "https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/javascript;charset=UTF-8",
+      "is_json": false,
+      "body_size": 19948,
+      "record_count": 0,
+      "score": 9,
+      "headers": {
+        "origin": "https://mapabalizasv16.es",
+        "referer": "https://mapabalizasv16.es/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "accept-language": "es-ES"
+      },
+      "sample": null,
+      "body_preview": "!function(){var e={343:function(e){\"use strict\";for(var t=[],n=0;n<256;++n)t[n]=(n+256).toString(16).substr(1);e.exports=function(e,n){var r=n||0,i=t;return[i[e[r++]],i[e[r++]],i[e[r++]],i[e[r++]],\"-\",i[e[r++]],i[e[r++]],\"-\",i[e[r++]],i[e[r++]],\"-\",i[e[r++]],i[e[r++]],\"-\",i[e[r++]],i[e[r++]],i[e[r++",
+      "timestamp": "2026-01-06T14:45:01.172577"
+    },
+    {
+      "url": "https://static.cloudflareinsights.com/beacon.min.js",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/javascript;charset=UTF-8",
+      "is_json": false,
+      "body_size": 19948,
+      "record_count": 0,
+      "score": 9,
+      "headers": {
+        "referer": "https://mapabalizasv16.es/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "accept-language": "es-ES"
+      },
+      "sample": null,
+      "body_preview": "!function(){var e={343:function(e){\"use strict\";for(var t=[],n=0;n<256;++n)t[n]=(n+256).toString(16).substr(1);e.exports=function(e,n){var r=n||0,i=t;return[i[e[r++]],i[e[r++]],i[e[r++]],i[e[r++]],\"-\",i[e[r++]],i[e[r++]],\"-\",i[e[r++]],i[e[r++]],\"-\",i[e[r++]],i[e[r++]],\"-\",i[e[r++]],i[e[r++]],i[e[r++",
+      "timestamp": "2026-01-06T14:45:01.174464"
+    },
+    {
+      "url": "https://mapabalizasv16.es/app.js",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/javascript",
+      "is_json": false,
+      "body_size": 231824,
+      "record_count": 0,
+      "score": 14,
+      "headers": {
+        "referer": "https://mapabalizasv16.es/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "accept-language": "es-ES"
+      },
+      "sample": null,
+      "body_preview": "\r\nconst isMobile = window.innerWidth <= 767;\r\n//const isiOS = /iPad|iPhone|iPod/.test(navigator.userAgent);\r\n\r\n// =====================================================\r\n// CONFIG\r\n// =====================================================\r\nconst API_URL = \"https://api.mapabalizasv16.es/api/v16\";\r\n\r\n//",
+      "timestamp": "2026-01-06T14:45:01.192264"
+    },
+    {
+      "url": "https://api.mapabalizasv16.es/api/v16",
+      "method": "GET",
+      "status": 200,
+      "content_type": "text/plain",
+      "is_json": false,
+      "body_size": 171252,
+      "record_count": 0,
+      "score": 4,
+      "headers": {
+        "referer": "https://mapabalizasv16.es/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "accept-language": "es-ES",
+        "x-api-key": "1j74ls84yj"
+      },
+      "sample": null,
+      "body_preview": "DlYTXVwUAANJeQFWXA8KRUZQAAhEWVYbbERHXBkLT0VeAwpCQTwPFFcWB0FRDxUVDwIuD0REXFdORBwBQUBfFQhCVkoPVBQARBcLTFpQHA1HRkoPVBoaRBcKW0NXGg9CWEROWQcGA1ldBxVEFxo4FUscCzRWSg9LEBoSRFwaVlwPewcRBURdGwADDxRXGxREXRsAB05RGhpEFxo7GxRISwERRAEaFhsLWFYcEAdJGk9WL0FUEAdGb1kZEQdfS1dYRF1KGgIPQ1scFUQXGjwYCkhLVTYHQV0UBhUPFFcZE0NR",
+      "timestamp": "2026-01-06T14:45:01.440663"
+    }
+  ]
+}

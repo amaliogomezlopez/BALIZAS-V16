@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_a60514a248ecb2233988a1a0f4656b35 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_a60514a248ecb2233988a1a0f4656b35" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_a60514a248ecb2233988a1a0f4656b35 = L.map(
+                "map_a60514a248ecb2233988a1a0f4656b35",
+                {
+                    center: [40.4637, -3.7492],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 6,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_f6656cd2b47d7ee21e0c5d493dd28b3a = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_f6656cd2b47d7ee21e0c5d493dd28b3a.addTo(map_a60514a248ecb2233988a1a0f4656b35);
+        
+    
+            var heat_map_ff000ddb9c869f1d4bb228d6fc5de84c = L.heatLayer(
+                [[40.4893, -3.8679], [40.4168, -3.7038], [39.8628, -4.0273], [40.4292, -3.6766]],
+                {
+  "minOpacity": 0.4,
+  "maxZoom": 18,
+  "radius": 15,
+  "blur": 10,
+  "gradient": {
+  0.4: "blue",
+  0.65: "lime",
+  1: "red",
+},
+}
+            );
+        
+    
+            heat_map_ff000ddb9c869f1d4bb228d6fc5de84c.addTo(map_a60514a248ecb2233988a1a0f4656b35);
+        
+    
+            var feature_group_2065e676d6604ad618dcf828aced78cc = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_d41fc8c964064efb3a132d24b1a7389c = L.circleMarker(
+                [40.4292, -3.6766],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_2065e676d6604ad618dcf828aced78cc);
+        
+    
+        var popup_9bf839cb10681ad5301529cc85c6cee5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3c0e3611e1bf2d86ac5aa6c129fa88e8 = $(`<div id="html_3c0e3611e1bf2d86ac5aa6c129fa88e8" style="width: 100.0%; height: 100.0%;">         <b>Beacon ID:</b> TEST-LEA...<br>         <b>Address Type:</b> PLACE<br>         <b>Detected:</b> 2026-01-06 15:25:11.715430<br>         <b>Risk:</b> HIGH         </div>`)[0];
+                popup_9bf839cb10681ad5301529cc85c6cee5.setContent(html_3c0e3611e1bf2d86ac5aa6c129fa88e8);
+            
+        
+
+        circle_marker_d41fc8c964064efb3a132d24b1a7389c.bindPopup(popup_9bf839cb10681ad5301529cc85c6cee5)
+        ;
+
+        
+    
+    
+            circle_marker_d41fc8c964064efb3a132d24b1a7389c.bindTooltip(
+                `<div>
+                     Leak: place
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_2065e676d6604ad618dcf828aced78cc.addTo(map_a60514a248ecb2233988a1a0f4656b35);
+        
+    
+            var layer_control_de7dfca261a2847df42a482f7d3b5f3a_layers = {
+                base_layers : {
+                    "cartodbdarkmatter" : tile_layer_f6656cd2b47d7ee21e0c5d493dd28b3a,
+                },
+                overlays :  {
+                    "Road Safety Heatmap" : heat_map_ff000ddb9c869f1d4bb228d6fc5de84c,
+                    "Privacy Leaks (Residential)" : feature_group_2065e676d6604ad618dcf828aced78cc,
+                },
+            };
+            let layer_control_de7dfca261a2847df42a482f7d3b5f3a = L.control.layers(
+                layer_control_de7dfca261a2847df42a482f7d3b5f3a_layers.base_layers,
+                layer_control_de7dfca261a2847df42a482f7d3b5f3a_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_a60514a248ecb2233988a1a0f4656b35);
+
+        
+</script>
+</html>
